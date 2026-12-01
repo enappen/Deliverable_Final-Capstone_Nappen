@@ -1,0 +1,73 @@
+/* Font Imports 
+    Lato is designed by Lukasz Dziedzic and licensed under the Open Font License. 
+    Licensing Information: https://openfontlicense.org/ 
+*/
+@font-face {
+  font-family: "Lato";
+  src: url("Web-Fonts/Lato-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("Web-Fonts/Lato-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("Web-Fonts/Lato-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("Web-Fonts/Lato-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Global Values */
+:root {
+  --font-body: "Lato", "Arial", sans-serif;
+  --weight-body: 400;
+  --weight-heading: 700;
+  --theme-accent: #014032;
+  --theme-accent-light: #d6d4c9;
+  --theme-background: #f3f2ec;
+  --theme-dark: #010326;
+  --theme-hover: #f2836b;
+  --theme-ink: #000000;
+  --spacing: 1rem;
+  --spacing-sm: 0.5rem;
+  --padding-button: 0.3rem 1rem;
+  --padding-header: 0.75rem;
+  --radius: 0.5rem;
+  /* TODO: add breakpoint --width-max: ;*/
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--theme-ink);
+  background: var(--color-background);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
