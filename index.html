@@ -8,9 +8,9 @@
     <script src="navigation.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to Content</a>
+    <a class="skip-link" href="#main" id="skip">Skip to Content</a>
     <header class="header">
-      <h1>Science&Snack</h1>
+      <h1><a href="index.html" class="home-logo">Science&Snack</a></h1>
       <nav aria-label="Primary navigation">
         <button
           class="menu-button"
@@ -30,53 +30,87 @@
       </nav>
     </header>
     <main id="main">
+      <section id="feature-banner"> <!-- TODO: Replace placeholder content in this section -->
+        <h2>[Heading HERE]</h2>
+        <img src="Images/placeholder.svg" alt="PLACEHOLDER">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque
+          molestiae adipisci similique provident accusantium deserunt quasi
+          repudiandae amet? Voluptatibus illum optio iure exercitationem odio,
+          dolores quis ratione incidunt nisi at?
+        </p>
+      </section>
       <div class="card-container">
         <h2 id="resources">Resources</h2>
         <div class="card-row">
           <div class="card">
             <h3>US FDA</h3>
-            <img src="Images/card-can-label.svg" alt="Icon illustration of a soda can with a nutrition label." />
+            <img
+              src="Images/card-can-label.svg"
+              alt="Icon illustration of a soda can with a nutrition label."
+            />
             <p class="card-p">
               The reference guide serves as a resource for all the Daily Values
               on the Nutrition Facts and Supplement Facts labels.
             </p>
             <p class="card-link">
               <a
-                href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels">
-                Daily Values for Nutrients</a>
+                href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+              >
+                Daily Values for Nutrients</a
+              >
             </p>
           </div>
           <div class="card">
             <h3>USDA National Agricultural Library</h3>
-            <img src="Images/card-clipboard.svg" alt="Icon illustration of a clipboard." />
+            <img
+              src="Images/card-clipboard.svg"
+              alt="Icon illustration of a clipboard."
+            />
             <p class="card-p">
               The Dietary Reference Intake calculator calculates daily nutrient
               recommendations based on biometrics and activity level.
             </p>
             <p class="card-link">
               <a
-                href="https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator">
-                DRI Calculator</a>
+                href="https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator"
+              >
+                DRI Calculator</a
+              >
             </p>
           </div>
           <div class="card">
             <h3>Crop Science Journal</h3>
-            <img src="Images/card-beaker.svg" alt="Icon illustration of a science beaker with a carrot in it." />
+            <img
+              src="Images/card-beaker.svg"
+              alt="Icon illustration of a science beaker with a carrot in it."
+            />
             <p class="card-p">
               Crop Science is a peer-reviewed journal that publishes articles
               and research regarding the crops that nourish us.
             </p>
             <p class="card-link">
               <a href="https://acsess.onlinelibrary.wiley.com/journal/14350653">
-                Read the Latest Issue</a>
+                Read the Latest Issue</a
+              >
             </p>
           </div>
         </div>
       </div>
+      <form action="" method="get"> <!-- TODO: refine form -->
+        <h2>What's Next?</h2>
+        <fieldset>
+          <label for="next-topic">What do you want to learn more about?</label>
+          <legend>
+            We want to hear from you! What nutritious topic should we investigate next?
+          </legend>
+          <textarea id="next-topic" name="next-topic"></textarea>
+        </fieldset>
+      </form>
     </main>
     <footer>
       <p>&copy;2026 Science&Snack</p>
-      <p id="top"><a href="#main">Back to Top</a></p>
+      <p id="top"><a href="#skip">Back to Top</a></p>
     </footer>
   </body>
 </html>
