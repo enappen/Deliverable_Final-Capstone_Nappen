@@ -5,13 +5,428 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Studies | Science&Snack</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="navigation.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to Content</a>
-    <header class="study-header">
+    <header class="header">
       <h1>Science&Snack</h1>
+      <nav aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="studies.html" aria-current="page">Studies</a></li>
+          <li><a href="diet-tips.html">Diet Tips</a></li>
+          <li><a href="join.html">Join</a></li>
+        </ul>
+      </nav>
     </header>
     <main id="main">
+      <section>
+        <h1>Determining the best wheat class to use as a nutrient-dense food source</h1>
+        <p>
+          Wheat is a core component of the American diet. It&#39;s no such surprise 
+          that the food use of the different wheat varieties has maintained fairly consistent 
+          use over the past 50 years (USDA Economic Research Service, 2026). According to Sthapit&#39;s 
+          study on Genetic diversity in historical and modern wheat varieties of the U.S. Pacific 
+          Northwest, genomic biodiversity in the 5 main classes have wheat have not faced a significant 
+          decline from 1930 to today (even with new wheat breeding methods). With a high biodiversity 
+          in the wheat class varieties and consistent use by the public, wheat can be a great 
+          nutrient-dense food source. Between the five classes of wheat, we will compare varieties 
+          to determine which wheat class should be prioritized in our diets based off of macro- and 
+          micro-nutrient make-up. 
+        </p>
+      </section>
+      <section id="story-frame">
+            <h2>D1 · Story Frame</h2>
+            <p>
+                With the rise of processed foods and nutrition deficiencies amongst the American population, 
+                a need has grown for identifying nutrient-dense sources of food. According to the wheat data 
+                recorded by the U.S. Department of Agriculture, Economic Research Service, the food use of 
+                wheat has not just remained consistent over the past 50 years, but average use of each wheat 
+                class has remained consistent as well. 
+            </p>
+            <p>
+                It is clear that wheat is still a staple component of the American diet. Wheat has been modified 
+                substantially over the years. To ensure our popular wheat varieties have not significantly declined 
+                in their biodiversity, Sthapit lead a research study on Genetic diversity in historical and modern 
+                wheat varieties of the U.S. Pacific Northwest which lead to surprising results. While there was a 
+                small dip in genetic diversity around the early 1960&#39;s and early 1990&#39;s (see editorial figure 2), &quot;the level of diversity was 
+                back to the pre-1930 varieties [by the year 2000 and onward]&quot; (Sthapit, 2020). The study showed that 
+                as wheat breeding evolved, while there were occasional dips in genomic diversity, on average it has 
+                been maintained over the past 100 years. Having biodiversity in wheat varieties contributes to the 
+                type of nutrition that is consumed from the food directly. 
+            </p>
+            <p>
+                As wheat is a staple food in our diets and a biodiverse crop, different classes of wheat carry 
+                different nutrient profiles. Currently, markets offer many different wheat-based products, but 
+                with different nutrient profiles, it is important to determine which wheat class delivers the highest 
+                nutrient density. It is recommended to get nutrition from diverse sources, but to combat common 
+                nutrient deficiencies it can be beneficial to prioritize the consumption of wheat with the highest 
+                quantity of daily value nutrients. 
+            </p>
+            <p>
+                According to the Wheat Class Nutrition Comparison table below, the most nutrient-dense variety can actually
+                be found in two varieties, soft white and durum wheat. Soft white wheat is a nutrient-dense source for daily 
+                value micro-nutrients, containing the highest quantities for vitamins, minerals, and fiber (with the exception of 
+                natural sugars and sodium--which are recommended to be limiting in consumption). For macro-nutrients, durum wheat 
+                has the highest source of calories, protein, and fat. The har red winter variety is a close second place for macro-nutrients,
+                with the same amount of calories and a higher source of carbohydrates. 
+            </p>
+            <p>
+                Throughout the decades wheat has maintained its place as a staple in our diets and its genetic diversity. Depending on 
+                the dietary needs of an individual, there are benefits for consuming a variety of classes of wheat. However, if you are 
+                planning on maximizing your nutrient consumption, prioritizing durum and soft white varieties may help you reach 
+                your daily value nutrient goals easier. 
+            </p>
+        </section>
+        <section id="figures">
+            <h2>D2 · Editorial Figures</h2>
+            <div class="story-grid">
+                <figure>
+                    <img src="images/USDA_Wheat_Food-Use.svg" 
+                        alt="An area bar chart with quarterly comparisons of the five wheat class varieties for 
+                            grow years 1975/76, 1985/86, 1995/96, 2005/06, 2015/16, and 2025/26. The overall trend 
+                            show an increase from years 1975/76 and 1985/86, up to 1995/96. From that point forward,
+                            a clear yearly pattern is fairly maintained and repeated each year." 
+                        width="800" height="450">
+                <figcaption>
+                    The pattern of food use in the historical data reflect an fairly consistent food use of the 5 main classes of wheat. 
+                    This consistency illustrates how wheat has remained prevalent as a staple in the 
+                    American diet.<br>Source: Quarterly reports from the U.S. Department of Agriculture&#39;s Economic Service Research on 
+                    Wheat Data - Data Visualization.
+                </figcaption>
+                </figure>
+                <figure>
+                    <img src="images/Wiley_Genetic-Diversity.jpg" 
+                    alt="Line chart data presents a consistent average for genetic diversity
+                        in Spring and Winter wheat varieties with a large drop (especially for Oregon) from
+                        1979 to 1999 when the genetic diversity started returning to its previous average
+                         (around 0.8 on the Simpson Index)." 
+                    width="800" height="450" id="gene-tracker-img">
+                    <figcaption>The line graph charts the Simpsons Index for Spring and Winter wheat 
+                        varieties. The Simpsons index is used to determine genetic diversity found in 
+                        wheat in the Idaho, Oregon, and Washington regions. 
+                        <br>Source: Sthapit, Genetic Diversity in historical and modern wheat varieties 
+                        of the U.S. Pacific Northwest, Figure 2.
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <section id="data-table">
+            <h2>D3 · Wheat Class Nutrition Comparison per 100g Portion</h2>
+            <div class="table-region" role="region" aria-label="Wheat-Class-Nutrition-Comparison" tabindex="0">
+                <table aria-label="Nutrition Comparison Table">
+                    <caption>Macro- and micro-nutrient comparisons between wheat class varieties 
+                        determine that the most nutrient-dense varieties of wheat include durum (for macro-nutrients)
+                        and soft white (for micro-nutrients and fiber). 
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Nutrient</th>
+                            <th scope="col">Hard Red Winter</th>
+                            <th scope="col">Hard Red Spring</th>
+                            <th scope="col">Soft Red Spring</th>
+                            <th scope="col">Soft White</th>
+                            <th scope="col">Durum</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">KCAL</th>
+                            <td>375</td>
+                            <td>329</td>
+                            <td>331</td>
+                            <td>340</td>
+                            <td>375</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Protein</th>
+                            <td>11g</td>
+                            <td>15.4g</td>
+                            <td>10.4g</td>
+                            <td>10.7g</td>
+                            <td>16.6g</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Carbs</th>
+                            <td>77.9g</td>
+                            <td>68g</td>
+                            <td>74.2g</td>
+                            <td>75.4g</td>
+                            <td>70.9g</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Fat</th>
+                            <td>2.21g</td>
+                            <td>1.92g</td>
+                            <td>1.56g</td>
+                            <td>1.99g</td>
+                            <td>2.72g</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Fiber</th>
+                            <td>10.6g</td>
+                            <td>12.2g</td>
+                            <td>12.5g</td>
+                            <td>12.7g</td>
+                            <td>7.5g</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Vitamin D</th>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Potassium</th>
+                            <td>388mg</td>
+                            <td>340mg</td>
+                            <td>397mg</td>
+                            <td>435mg</td>
+                            <td>376mg</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Iron</th>
+                            <td>2.8mg</td>
+                            <td>3.6mg</td>
+                            <td>3.21mg</td>
+                            <td>5.37mg</td>
+                            <td>3.71mg</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Calcium</th>
+                            <td>33mg</td>
+                            <td>25mg</td>
+                            <td>27mg</td>
+                            <td>34mg</td>
+                            <td>23mg</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sodium</th>
+                            <td>&lt;2.49mg</td>
+                            <td>2mg</td>
+                            <td>2mg</td>
+                            <td>2mg</td>
+                            <td>&lt;2.48mg</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sugar</th>
+                            <td>0.97g</td>
+                            <td>0.41g</td>
+                            <td>0.41g</td>
+                            <td>0.41g</td>
+                            <td>0.8g</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="source-note">
+                The nutrients chosen to compare values for each wheat 
+                class were chosen to reflect items that are required on a nutrition label (determined by the U.S. Food &
+                 Drug Administration). The data source for each wheats nutrition information can be found on the U.S. 
+                 Department of Agriculture's FoodData Central Food Details page.
+            </p>
+        </section>
+        <section id="vector-story">
+            <h2>D4 · Responsive SVG</h2>
+            <svg class="story-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" 
+                aria-labelledby="An infographic featuring an illustration of soft white and durum 
+                wheat varieties. There are bullets listing the nutrients that they have the highest amount 
+                of nutrients in compared to other varieties (micro-nutrients for soft white and macro-nutrients for durum).">
+                <title id="graphic-title">Top Wheat Choices</title>
+                <desc id="graphic-desc">The infographic lists soft white's top nutrients in comparison to 
+                    other varieties: 12.7g fiber, 376mg potassium, 5.37mg iron, and 34mg of calcium. 
+                    For durum it list 375 calories, 16.6g protein, 2.72g fat, and 70.9g carbs (it should be 
+                    noted that red hard winter wheat has higher carbs but for macro-nutrients durum is the most nutrient-dense).
+                </desc>
+                <defs>
+                <style>
+                .cls-1 {
+                    letter-spacing: 0em;
+                }
+
+                .cls-2 {
+                    font-size: 20px;
+                }
+
+                .cls-2, .cls-3 {
+                    font-family: MyriadPro-Regular, 'Myriad Pro';
+                }
+
+                .cls-4 {
+                    letter-spacing: 0em;
+                }
+
+                .cls-5, .cls-6, .cls-7, .cls-8 {
+                    stroke: #000;
+                    stroke-miterlimit: 10;
+                }
+
+                .cls-5, .cls-7 {
+                    fill: #dbdbdb;
+                }
+
+                .cls-9 {
+                    font-family: Lato-Heavy, Lato;
+                    font-size: 14px;
+                    font-weight: 800;
+                }
+
+                .cls-15 {
+                    fill: #999;
+                }
+
+                .cls-6 {
+                    stroke-width: 4px;
+                }
+
+                .cls-6, .cls-8 {
+                    fill: none;
+                }
+
+                .cls-7 {
+                    stroke-width: 1.1px;
+                }
+
+                .cls-3 {
+                    font-size: 52px;
+                }
+
+                .cls-8 {
+                    stroke-width: 7px;
+                }
+
+                .cls-23 {
+                    fill: #e6e6e6;
+                }
+
+                </style>
+                </defs>
+                <g id="SVG_background">
+                    <rect class="cls-23" width="800" height="400"/>
+                </g>
+                <g id="divider">
+                    <line class="cls-8" x1="400" x2="400" y2="400"/>
+                </g>
+                <g id="label_lines">
+                    <rect class="lines" id="LL_4" x="324.92" y="98.21" width="150.16" height="2"/>
+                    <rect class="lines" id="LL_3" x="284.92" y="147.11" width="230.16" height="2"/>
+                    <rect class="lines" id="LL_2" x="256.92" y="196" width="286.16" height="2"/>
+                    <rect class="lines" id="LL_1" x="324.92" y="244.9" width="150.16" height="2"/>
+                    <text class="cls-9" transform="translate(415.84 91.67)"><tspan x="0" y="0">KCAL</tspan></text>
+                    <text class="cls-9" transform="translate(350.94 91.67)"><tspan x="0" y="0">Fiber</tspan></text>
+                    <text class="cls-9" transform="translate(415.84 139.67)"><tspan x="0" y="0">Protein</tspan></text>
+                    <text class="cls-9" transform="translate(318.6 139.67)"><tspan x="-8" y="0">Potassium</tspan></text>
+                    <text class="cls-9" transform="translate(415.84 190.93)"><tspan x="0" y="0">Fat</tspan></text>
+                    <text class="cls-9" transform="translate(357.97 190.93)"><tspan x="0" y="0">Iron</tspan></text>
+                    <text class="cls-9" transform="translate(415.84 237.75)"><tspan x="0" y="0">Carbs</tspan></text>
+                    <text class="cls-9" transform="translate(333.14 237.75)"><tspan x="-2" y="0">Calcium</tspan></text>
+                    <text class="cls-2" transform="translate(483.32 104.55)"><tspan x="0" y="0">375</tspan></text>
+                    <text class="cls-2" transform="translate(266.52 104.55)"><tspan x="0" y="0">12.7 g</tspan></text>
+                    <text class="cls-2" transform="translate(522.16 153.74)"><tspan x="0" y="0">16.6 g</tspan></text>
+                    <text class="cls-2" transform="translate(214.01 153.74)"><tspan x="0" y="0">376 mg</tspan></text>
+                    <text class="cls-2" transform="translate(551.33 202.63)"><tspan x="0" y="0">2.72 g</tspan></text>
+                    <text class="cls-2" transform="translate(186.43 202.63)"><tspan x="0" y="0">5.37mg</tspan></text>
+                    <text class="cls-2" transform="translate(483.08 251.9)"><tspan x="0" y="0">70.9 g</tspan></text>
+                    <text class="cls-2" transform="translate(264.49 251.9)"><tspan x="0" y="0">34 mg</tspan></text>
+                </g>
+                <g id="Text_Soft-white">
+                    <text class="cls-3" transform="translate(203.9 368.52)"><tspan x="0" y="0">WHITE</tspan></text>
+                    <text class="cls-3" transform="translate(64.24 368.52)"><tspan x="0" y="0">SOFT</tspan></text>
+                </g>
+                <g id="Text_Durum">
+                    <text class="cls-3" transform="translate(514.15 368.46)"><tspan x="0" y="0">DURUM</tspan></text>
+                </g>
+                <g id="Soft-White">
+                    <path id="sw_stem" class="cls-6" d="M50,325c0-33.13,13.55-160.85,42.64-183.47"/>
+                    <g id="wheat-berry">
+                    <path id="sw_wb_top" class="cls-5" d="M135.94,64.76c-.72-18.85,18.18-23.79,30.08-33.47-8.78,11.48-13.4,36.92-30.08,33.47Z"/>
+                    <path id="sw_wb_r6_a" class="cls-5" d="M132.83,75.59c-8.58-16.09,3.61-32.81,3.61-32.81,4.47,16.37,8.01,26.29-3.61,32.81Z"/>
+                    <path id="sw_wb_r6_c" class="cls-5" d="M131.63,76.07c7.35-16.68,28.04-17.43,28.04-17.43-10.11,13.63-15.73,22.54-28.04,17.43Z"/>
+                    <path id="sw_wb_r6_b" class="cls-5" d="M128.58,73.61c1.4-18.18,20.67-25.74,20.67-25.74-5.02,16.21-7.36,26.48-20.67,25.74Z"/>
+                    <path id="sw_wb_r5_a" class="cls-5" d="M123.8,89.7c-8.58-16.09,3.61-32.81,3.61-32.81,4.47,16.37,8.01,26.29-3.61,32.81Z"/>
+                    <path id="sw_wb_r5_c" class="cls-5" d="M124.01,88.61c8.2-16.28,28.89-15.97,28.89-15.97-10.8,13.09-16.86,21.71-28.89,15.97Z"/>
+                    <path id="sw_wb_r5_b" class="cls-5" d="M122.51,89.54c-2.47-18.06,14.77-29.53,14.77-29.53-1.49,16.9-1.6,27.44-14.77,29.53Z"/>
+                    <path id="sw_wb_r4_a" class="cls-5" d="M119.64,103.32c-12.52-8.5-5.37-18.11-2.04-32.95,7.19,15.37,12.38,24.54,2.04,32.95Z"/>
+                    <path id="sw_wb_r4_c" class="cls-5" d="M115.47,92.28c14.26-11.36,32.92-2.42,32.92-2.42-15.29,7.37-24.4,12.66-32.92,2.42Z"/>
+                    <path id="sw_wb_r4_b" class="cls-5" d="M117.94,99.06c-2.47-18.06,14.77-29.53,14.77-29.53-1.49,16.9-1.6,27.44-14.77,29.53Z"/>
+                    <path id="sw_wb_r3_a" class="cls-5" d="M106.28,115.62c-8.58-16.09,3.61-32.81,3.61-32.81,4.47,16.37,8.01,26.29-3.61,32.81Z"/>
+                    <path id="sw_wb_r3_c" class="cls-7" d="M106.73,110.08c10.97-20.54,33.93-12.85,33.93-12.85-13.8,12.55-21.74,20.97-33.93,12.85Z"/>
+                    <path id="sw_wb_r3_b" class="cls-5" d="M108.91,113.16c-2.47-18.06,14.77-29.53,14.77-29.53-1.49,16.9-1.6,27.44-14.77,29.53Z"/>
+                    <path id="sw_wb_r2_a" class="cls-5" d="M101.16,127.42c-8.58-16.09-.35-28.21-.35-28.21,7.86,14.05,11.97,21.69.35,28.21Z"/>
+                    <path id="sw_wb_r2_c" class="cls-5" d="M98.1,123.94c14.43-19.39,34.61-11.97,34.61-11.97-20.18,16.21-24.09,20.16-34.61,11.97Z"/>
+                    <path id="sw_wb_r2_b" class="cls-5" d="M99.88,127.27c-2.47-18.06,14.77-29.53,14.77-29.53-1.49,16.9-1.6,27.44-14.77,29.53Z"/>
+                    <path id="sw_wb_r1_a" class="cls-5" d="M92.13,141.53c-8.58-16.09,2.39-29.02,2.39-29.02,5.85,12.33,9.23,22.5-2.39,29.02Z"/>
+                    <path id="sw_wb_r1_c" class="cls-5" d="M90.6,141.47c7.93-21.42,28.68-14.2,28.68-14.2-10.62,13.23-16.57,19.78-28.68,14.2Z"/>
+                    <path id="sw_wb_r1_b" class="cls-5" d="M90.84,141.37c-5.59-18.76,16.3-26.39,16.3-26.39-1.49,16.9-3.13,24.31-16.3,26.39Z"/>
+                    </g>
+                </g>
+                <g id="Durum">
+                    <path id="d_stem" class="cls-6" d="M750,325.77c0-33.13-13.55-160.85-42.64-183.47"/>
+                    <g id="wheat-berry-2" data-name="wheat-berry">
+                    <g id="d_wb_r4_top">
+                        <path class="cls-15" d="M689.01,108.99c-7.45,0-8.88-8.71-9.48-12.43l-.06-.38c-.39-2.31-1.48-4.58-12.59-22.61,11.39,17.29,12.65,19,14.89,20.46.37.24.9.51,1.57.86,2.64,1.36,7.05,3.63,8.26,7.48.62,1.96.33,4.14-.87,6.48-.6.09-1.18.14-1.72.14Z"/>
+                        <path class="d-outline" d="M676.03,87.96c3.12,4.49,4.14,5.48,5.53,6.38.39.25.92.53,1.6.88,2.58,1.33,6.91,3.56,8.08,7.26.57,1.81.32,3.84-.76,6.03-.51.07-1,.11-1.48.11-7.13,0-8.52-8.49-9.11-12.12l-.06-.38c-.25-1.5-.72-2.86-3.8-8.16h0ZM652.2,50.59c24.82,39.98,26.39,42.67,26.89,45.66.57,3.4,1.87,13.12,9.92,13.12.62,0,1.27-.06,1.97-.18,5.19-9.88-6.5-13.84-9.01-15.47-2.91-1.89-4.48-4.75-29.77-43.13h0Z"/>
+                    </g>
+                    <g id="d_wb_r4_c">
+                        <path class="cls-15" d="M697.01,119.36c-2.42-.39-4.26-1.42-5.47-3.06-2.67-3.62-1.77-9.36-1.34-12.11l.06-.38c.36-2.34.08-4.58-4.88-25.36,5.4,19.93,6.07,21.95,7.74,24.03.28.34.7.77,1.22,1.31,2.08,2.11,5.56,5.65,5.51,9.69-.02,2.05-.98,4.03-2.85,5.89Z"/>
+                        <path class="d-outline" d="M689.57,94.92c1.56,5.24,2.22,6.49,3.26,7.79.29.36.71.79,1.25,1.34,2.04,2.07,5.45,5.54,5.41,9.42-.02,1.9-.9,3.74-2.6,5.49-2.23-.4-3.92-1.37-5.04-2.88-2.57-3.49-1.69-9.13-1.27-11.83l.06-.38c.23-1.5.21-2.95-1.06-8.94h0ZM678.6,51.98c11.1,45.73,11.75,48.78,11.29,51.77-.56,3.67-2.6,14.57,7.25,16.01,8.01-7.77-1.85-15.18-3.73-17.51-2.18-2.71-2.77-5.91-14.82-50.27h0Z"/>
+                    </g>
+                    <g id="d_wb_r4_a">
+                        <path class="cls-15" d="M693.34,118.58c-5.84,0-8.9-6.98-10.21-9.96l-.15-.35c-.95-2.14-2.58-4.07-17.82-18.77,15.34,13.92,16.98,15.26,19.52,16.12.42.14,1,.27,1.74.44,2.89.66,7.73,1.77,9.86,5.19,1.08,1.74,1.34,3.93.77,6.49-1.29.56-2.53.84-3.7.84Z"/>
+                        <path d="M677.61,101.16c4.14,3.57,5.37,4.27,6.94,4.81.44.15,1.03.28,1.77.45,2.83.65,7.58,1.73,9.63,5.02,1,1.61,1.26,3.64.77,6.03-1.18.49-2.31.73-3.38.73-5.59,0-8.59-6.82-9.87-9.73l-.15-.35c-.62-1.39-1.41-2.6-5.71-6.96h0ZM645.23,70.89c33.99,32.55,36.18,34.76,37.4,37.53,1.26,2.85,4.38,10.53,10.71,10.53,1.22,0,2.56-.29,4.03-.95,2.57-10.86-9.73-11.79-12.57-12.75-3.29-1.11-5.52-3.49-39.57-34.36h0Z"/>
+                    </g>
+                    <g id="d_wb_r3_c">
+                        <path class="cls-15" d="M705.89,124.98c-2.43-.34-4.29-1.34-5.53-2.95-2.74-3.57-1.95-9.32-1.58-12.09l.05-.38c.31-2.32-.07-4.82-5.4-25.32,5.81,19.88,6.52,21.89,8.24,23.94.28.34.71.76,1.25,1.28,2.12,2.07,5.67,5.54,5.7,9.57.02,2.05-.9,4.05-2.73,5.94Z"/>
+                        <path d="M697.97,100.7c1.67,5.21,2.35,6.45,3.41,7.72.3.35.73.78,1.28,1.31,2.08,2.03,5.56,5.43,5.59,9.31.01,1.9-.82,3.76-2.49,5.54-2.23-.35-3.95-1.29-5.1-2.78-2.64-3.44-1.87-9.09-1.5-11.81l.05-.38c.2-1.51.15-2.95-1.24-8.91h0ZM686.15,57.97c12,45.5,12.71,48.54,12.31,51.54-.49,3.68-2.31,14.62,7.57,15.86,7.86-7.92-2.15-15.14-4.07-17.44-2.23-2.67-2.88-5.86-15.81-49.97h0Z"/>
+                    </g>
+                    <g id="d_wb_r3_a">
+                        <path class="cls-15" d="M693.36,127.24c-6.72,0-8.86-8.06-9.77-11.5l-.1-.37c-.61-2.26-1.92-4.42-14.72-21.28,13.01,16.1,14.44,17.68,16.81,18.91.39.2.95.42,1.65.7,2.75,1.1,7.37,2.93,8.95,6.64.8,1.89.73,4.08-.23,6.53-.9.23-1.77.35-2.58.35Z"/>
+                        <path d="M679.28,107.53c3.54,4.16,4.65,5.05,6.12,5.81.41.21.97.44,1.68.72,2.7,1.07,7.22,2.87,8.74,6.44.75,1.75.69,3.79-.17,6.07-.8.2-1.57.29-2.3.29-6.43,0-8.52-7.86-9.41-11.22l-.1-.37c-.39-1.47-1-2.78-4.57-7.75h0ZM651.92,72.65c28.59,37.38,30.42,39.9,31.2,42.83.86,3.2,2.97,12.14,10.23,12.14.88,0,1.83-.13,2.86-.41,4.2-10.34-7.81-13.14-10.47-14.53-3.08-1.6-4.92-4.29-33.82-40.03h0Z"/>
+                    </g>
+                    <g id="d_wb_r3_b">
+                        <path class="cls-15" d="M698.62,128.08c-7.01,0-8.86-8.34-9.65-11.9l-.08-.37c-.52-2.29-1.74-4.5-13.84-21.87,12.34,16.63,13.7,18.26,16.02,19.59.38.22.93.46,1.62.77,2.71,1.21,7.24,3.23,8.67,7,.73,1.92.56,4.11-.5,6.52-.78.17-1.53.25-2.23.25Z"/>
+                        <path d="M685,107.79c3.37,4.31,4.44,5.24,5.88,6.06.4.23.95.48,1.65.79,2.65,1.18,7.1,3.17,8.47,6.79.67,1.78.53,3.81-.42,6.06-.68.14-1.34.21-1.97.21-6.7,0-8.51-8.13-9.28-11.6l-.08-.37c-.33-1.48-.88-2.82-4.25-7.93h0ZM659.11,71.81c27.03,38.52,28.75,41.12,29.41,44.07.74,3.29,2.52,12.56,10.1,12.56.77,0,1.6-.1,2.5-.3,4.62-10.16-7.26-13.45-9.86-14.94-3.01-1.73-4.74-4.49-32.15-41.39h0Z"/>
+                    </g>
+                    <g id="d_wb_r2_c">
+                        <path class="cls-15" d="M710.19,135.2c-2.38-.61-4.11-1.8-5.17-3.55-2.33-3.85-.91-9.48-.23-12.19l.09-.37c.57-2.3.5-4.55-2.55-25.69,3.57,20.33,4.05,22.4,5.52,24.63.24.37.62.83,1.1,1.41,1.88,2.29,5.02,6.13,4.61,10.15-.21,2.04-1.34,3.93-3.37,5.6Z"/>
+                        <path d="M705,110.19c1.08,5.36,1.62,6.67,2.54,8.05.25.38.64.85,1.12,1.44,1.84,2.25,4.92,6.01,4.52,9.87-.2,1.89-1.23,3.65-3.09,5.23-2.18-.6-3.78-1.72-4.76-3.33-2.25-3.71-.86-9.24-.19-11.9l.09-.37c.37-1.47.48-2.92-.24-9h0ZM697.99,66.42c6.89,46.55,7.26,49.65,6.53,52.58-.89,3.6-3.92,14.27,5.76,16.6,8.69-7.01-.46-15.28-2.12-17.78-1.92-2.9-2.22-6.14-10.18-51.41h0Z"/>
+                    </g>
+                    <g id="d_wb_r2_a">
+                        <path class="cls-15" d="M701.53,137.43c-6.11,0-8.88-7.35-10.07-10.49l-.14-.36c-.83-2.19-2.36-4.2-16.81-19.68,14.58,14.7,16.16,16.13,18.64,17.12.41.16.98.33,1.71.53,2.85.81,7.63,2.17,9.58,5.7.99,1.8,1.14,3.99.43,6.52-1.17.43-2.29.66-3.35.66Z"/>
+                        <path d="M686.34,119.21c3.95,3.78,5.14,4.55,6.68,5.16.43.17,1.01.34,1.75.54,2.8.79,7.48,2.13,9.35,5.52.92,1.66,1.07,3.7.45,6.06-1.06.38-2.08.57-3.04.57-5.85,0-8.56-7.18-9.72-10.25l-.14-.36c-.54-1.42-1.27-2.67-5.34-7.25h0ZM655.59,87.28c32.23,34.28,34.31,36.61,35.39,39.44,1.13,2.97,3.94,11.09,10.56,11.09,1.11,0,2.32-.23,3.66-.75,3.13-10.71-9.1-12.28-11.89-13.39-3.23-1.28-5.33-3.77-37.71-36.39h0Z"/>
+                    </g>
+                    <g id="d_wb_r2_b">
+                        <path class="cls-15" d="M705.81,133.68c-2.44-.2-4.36-1.08-5.7-2.62-2.94-3.4-2.5-9.19-2.29-11.97l.03-.38c.17-2.34-.36-4.81-6.88-24.94,6.97,19.49,7.8,21.45,9.63,23.4.3.32.75.71,1.32,1.21,2.24,1.94,5.99,5.2,6.26,9.22.14,2.05-.66,4.1-2.38,6.09Z"/>
+                        <path d="M696.47,109.91c1.97,5.1,2.72,6.3,3.86,7.51.32.34.77.73,1.35,1.23,2.2,1.91,5.87,5.09,6.13,8.96.13,1.9-.6,3.8-2.16,5.68-2.25-.22-4.02-1.05-5.25-2.48-2.84-3.28-2.41-8.96-2.2-11.7l.03-.38c.11-1.52-.02-2.95-1.76-8.83h0ZM682.15,67.96c14.66,44.71,15.55,47.7,15.33,50.72-.27,3.7-1.45,14.73,8.49,15.39,7.38-8.37-3.04-14.98-5.09-17.17-2.38-2.53-3.23-5.67-18.73-48.94h0Z"/>
+                    </g>
+                    <g id="d_wb_r1_b">
+                        <path class="cls-15" d="M708.04,141.88c-8.02,0-8.93-9.13-9.32-13.03l-.04-.38c-.24-2.33-1.19-4.67-11.13-23.37,10.27,17.98,11.42,19.77,13.57,21.36.35.26.87.57,1.51.96,2.54,1.52,6.8,4.07,7.77,7.99.49,1.99.06,4.15-1.28,6.41-.37.04-.74.05-1.09.05Z"/>
+                        <path d="M695.78,120.05c2.83,4.68,3.78,5.73,5.11,6.72.37.28.89.59,1.54.98,2.49,1.49,6.67,3.99,7.6,7.76.46,1.84.07,3.85-1.14,5.97-.3.02-.58.03-.86.03-7.68,0-8.57-8.89-8.94-12.69l-.04-.38c-.15-1.51-.54-2.9-3.27-8.38h0ZM674.36,81.24c22.24,41.47,23.64,44.26,23.94,47.27.36,3.52,1.07,13.75,9.73,13.75.42,0,.86-.02,1.32-.07,5.8-9.53-5.61-14.22-8.01-16.01-2.79-2.07-4.17-5.03-26.98-44.93h0Z"/>
+                    </g>
+                    <g id="d_wb_r1_a">
+                        <path class="cls-15" d="M706.43,148.62c-6,0-8.89-7.21-10.12-10.29l-.14-.35c-.88-2.17-2.44-4.15-17.19-19.34,14.86,14.41,16.47,15.8,18.97,16.74.41.15.99.31,1.72.5,2.87.75,7.67,2.02,9.69,5.51,1.03,1.78,1.21,3.97.56,6.51-1.21.48-2.39.72-3.48.72Z"/>
+                        <path d="M691.03,130.69c4.02,3.7,5.23,4.45,6.78,5.03.43.16,1.02.32,1.76.51,2.81.74,7.52,1.98,9.46,5.33.95,1.64,1.14,3.68.57,6.05-1.11.42-2.17.63-3.17.63-5.75,0-8.57-7.05-9.78-10.05l-.14-.36c-.57-1.41-1.33-2.64-5.48-7.14h0ZM659.66,99.38c32.9,33.64,35.02,35.93,36.16,38.73,1.18,2.92,4.11,10.88,10.61,10.88,1.15,0,2.41-.25,3.8-.82,2.92-10.77-9.34-12.1-12.15-13.15-3.25-1.22-5.4-3.67-38.42-35.64h0Z"/>
+                    </g>
+                    <g id="d_wb_r1_c">
+                        <path class="cls-15" d="M715.19,148.75c-2.37-.61-4.11-1.8-5.17-3.55-2.33-3.85-.91-9.48-.23-12.19l.09-.37c.56-2.28.46-4.8-2.56-25.75,3.58,20.39,4.06,22.46,5.53,24.69.24.37.62.83,1.1,1.41,1.88,2.29,5.02,6.13,4.61,10.15-.21,2.04-1.35,3.93-3.37,5.6Z"/>
+                        <path d="M710,123.74c1.08,5.36,1.62,6.67,2.54,8.05.25.38.64.85,1.12,1.44,1.84,2.25,4.92,6.01,4.52,9.87-.2,1.89-1.23,3.65-3.09,5.23-2.18-.6-3.78-1.72-4.76-3.33-2.25-3.71-.86-9.24-.19-11.9l.09-.37c.37-1.47.48-2.92-.24-9h0ZM702.98,79.98c6.89,46.55,7.26,49.65,6.53,52.58-.89,3.6-3.92,14.27,5.76,16.6,8.69-7.01-.46-15.28-2.12-17.78-1.92-2.9-2.22-6.14-10.18-51.41h0Z"/>
+                    </g>
+                    </g>
+                </g>
+            </svg>
+        </section>
     </main>
     <footer>
       <p>&copy;2026 Science&Snack</p>

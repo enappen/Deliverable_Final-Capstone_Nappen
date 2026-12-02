@@ -5,11 +5,29 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Join | Science&Snack</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="navigation.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to Content</a>
-    <header class="study-header">
+    <header class="header">
       <h1>Science&Snack</h1>
+      <nav aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="studies.html">Studies</a></li>
+          <li><a href="diet-tips.html">Diet Tips</a></li>
+          <li><a href="join.html" aria-current="page">Join</a></li>
+        </ul>
+      </nav>
     </header>
     <main id="main">
     </main>

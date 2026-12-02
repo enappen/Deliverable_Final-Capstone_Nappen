@@ -5,13 +5,74 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Science&Snack | Emily Nappen</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="navigation.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to Content</a>
-    <header class="study-header">
+    <header class="header">
       <h1>Science&Snack</h1>
+      <nav aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="studies.html">Studies</a></li>
+          <li><a href="diet-tips.html">Diet Tips</a></li>
+          <li><a href="join.html">Join</a></li>
+        </ul>
+      </nav>
     </header>
     <main id="main">
+      <div class="card-container">
+        <h2 id="resources">Resources</h2>
+        <div class="card-row">
+          <div class="card">
+            <h3>US FDA</h3>
+            <img src="Images/card-can-label.svg" alt="Icon illustration of a soda can with a nutrition label." />
+            <p class="card-p">
+              The reference guide serves as a resource for all the Daily Values
+              on the Nutrition Facts and Supplement Facts labels.
+            </p>
+            <p class="card-link">
+              <a
+                href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels">
+                Daily Values for Nutrients</a>
+            </p>
+          </div>
+          <div class="card">
+            <h3>USDA National Agricultural Library</h3>
+            <img src="Images/card-clipboard.svg" alt="Icon illustration of a clipboard." />
+            <p class="card-p">
+              The Dietary Reference Intake calculator calculates daily nutrient
+              recommendations based on biometrics and activity level.
+            </p>
+            <p class="card-link">
+              <a
+                href="https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator">
+                DRI Calculator</a>
+            </p>
+          </div>
+          <div class="card">
+            <h3>Crop Science Journal</h3>
+            <img src="Images/card-beaker.svg" alt="Icon illustration of a science beaker with a carrot in it." />
+            <p class="card-p">
+              Crop Science is a peer-reviewed journal that publishes articles
+              and research regarding the crops that nourish us.
+            </p>
+            <p class="card-link">
+              <a href="https://acsess.onlinelibrary.wiley.com/journal/14350653">
+                Read the Latest Issue</a>
+            </p>
+          </div>
+        </div>
+      </div>
     </main>
     <footer>
       <p>&copy;2026 Science&Snack</p>
