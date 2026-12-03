@@ -99,6 +99,7 @@ section {
   padding: var(--spacing);
 }
 
+
 /* || Structural Page Styles */
 main,
 footer {
@@ -152,6 +153,44 @@ footer {
   width: fit-content;
   min-width: 44px;
   font-weight: var(--weight-heading);
+}
+
+/* || Home Page Images */
+.feature {
+  color: var(--theme-accent);
+  max-width: 280px;
+  font-size: 1.25rem;
+}
+#feature-p {
+  position: relative;
+  max-width: 228px;
+  font-size: 0.75rem;
+}
+#feature-link1 {
+  position: relative;
+  left: 4rem;
+}
+#feature-link2 {
+  position:relative;
+  left: 3.5rem;
+}
+#feature-container {
+  justify-content: center;
+}
+.tag-head {
+  width: 100%;
+}
+.tag-heading {
+  font-size: 3rem;
+}
+.tagline {
+  position: relative;
+  top: -2.8rem;
+  right: -0.3rem;
+  font-size: 0.85rem;
+}
+.tagline em {
+  border-bottom: 0.25rem solid var(--theme-dark);
 }
 
 /* || Studies Page Images */
@@ -244,7 +283,7 @@ a:active {
 .card-container {
   background-color: var(--theme-accent);
   border-radius: var(--radius);
-  max-width: 960px;
+  max-width: 1000px;
 }
 .card img {
   max-width: 300px;
@@ -259,7 +298,6 @@ a:active {
 
 /* || Link and Card Styles */
 .card {
-  /*display: block;*/
   display: grid;
   grid-template-rows: repeat(4, 1fr);
   max-width: 100%;
@@ -271,6 +309,7 @@ a:active {
   border-radius: var(--radius);
   height: 420px;
 }
+
 .card-p {
   font-size: .75rem;
   padding-left: var(--spacing-sm);

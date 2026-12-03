@@ -30,16 +30,29 @@
       </nav>
     </header>
     <main id="main">
-      <section id="feature-banner"> <!-- TODO: Replace placeholder content in this section -->
-        <h2>[Heading HERE]</h2>
-        <img src="Images/placeholder.svg" alt="PLACEHOLDER">
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque
-          molestiae adipisci similique provident accusantium deserunt quasi
-          repudiandae amet? Voluptatibus illum optio iure exercitationem odio,
-          dolores quis ratione incidunt nisi at?
-        </p>
+      <section class="tag-head">
+        <h2 class="tag-heading">Science&Snack</h2>
+        <p class="tagline"><em>The best spot to find nutrition studies and diet tips that can help make a healthier you!</em><br>Tune in monthly to check out our updated studies and diet tips!</p>
       </section>
+      <div class="card-container">
+        <h2>Featured Content</h2>
+        <div class="card-row" id="feature-container">
+          <div class="card card-feature" id="feature-study">
+            <h3 class="feature" id="feature-heading">Check out our latest study on wheat!</h2>
+            <img id="feature-img" src="Images/wheat.png" alt="A photo of golden wheat with a blue sky background.">
+            <p id="feature-p">
+              Our latest study explores and compares different wheat varieties to determine which is the most nutrient-dense.
+            </p>  
+            <p id="feature-link1"><a href="studies.html">Latest Study</a></p>
+          </div>
+          <div class="card" id="feature-tip">
+            <h3 class="feature">Fiber Feature</h2>
+            <img src="Images/fiber-plate2.png" alt="A photo of legumes, bell peppers, brussels sprouts, tomatoes, corn, carrots, and snow peas.">
+            <p>Find out the importance of fiber and how it can improve your diet.</p>
+            <p id="feature-link2"><a href="diet-tips.html">Latest Diet Tip</a></p>
+          </div>
+        </div>  
+      </div>
       <div class="card-container">
         <h2 id="resources">Resources</h2>
         <div class="card-row">
@@ -97,16 +110,6 @@
           </div>
         </div>
       </div>
-      <form action="" method="get"> <!-- TODO: refine form -->
-        <h2>What's Next?</h2>
-        <fieldset>
-          <label for="next-topic">What do you want to learn more about?</label>
-          <legend>
-            We want to hear from you! What nutritious topic should we investigate next?
-          </legend>
-          <textarea id="next-topic" name="next-topic"></textarea>
-        </fieldset>
-      </form>
     </main>
     <footer>
       <p>&copy;2026 Science&Snack</p>
