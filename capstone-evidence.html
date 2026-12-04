@@ -73,40 +73,158 @@
               <td>[Adapt, refactor, replace, omit, or new]</td>
             </tr>
             <tr>
-              <td>Semantic Structure</td>
-              <td>Home Page (index.html)</td>
+              <td>General Semantic Structure</td>
               <td>
-                I decided to adapt the semantic structure of the home page
-                (index.html) from Deliverable 5. The organization and flow of
-                content is responsive. The introduction of the organization acts
-                like a banner at the top of the page providing the user with the
-                goals of the organization and what to expect from the website.
-                External links are placed in a card row. Each card has an SVG I
-                created to serve as an icon. One is a can with a food label (to
-                symbolize nutrition values in food), one is a clipboard (to
-                symbolize charts focusing on personal nutrient needs), and one
-                is a carrot in a beaker (to symbolize scientific studies
-                revolving around food). Icons are used so external references
-                can be changed/updated to new websites with out worrying about
-                tracking down new images and copyright. Each one of the three
-                topics should continuously be represented with external links.
+                All Pages (index.html, studies.html, diet-tips.html, and
+                join.html)
               </td>
               <td>
-                The general semantic structure from the home page was adapted
-                from Deliverable 5
+                The general semantic structure of each page from top to bottom
+                is in the following order: header (skip link, website logo/title
+                (with home link), menu button, navigation list (contained in the
+                menu button when visible)), main element, and footer (copyright
+                statement is on the left (or top on small screens) and the back
+                to top link is on the right (or bottom on small screens)).
+              </td>
+              <td>
+                This general layout has been used in each deliverable project to
+                have a normal html layout and expected flow that meets users
+                expectations. The header and footer structure was directly
+                adapted from Deliverable 5
+                (Module5-Responsive-Navigation-Deliverable/index.html) with the
+                only changes being made to the text content and theme colors.
+              </td>
+            </tr>
+            <tr>
+              <td>Home Page Semantic Structure</td>
+              <td>Home Page (index.html)</td>
+              <td>
+                The semantic structure for the home page in main, start with an
+                introduction to the site with a container holding the
+                site/organization name, a tagline with a statement that defines
+                what the purpose of the website is for (the best spot to find
+                nutrition studies and diet tips that can help make you
+                healthier), and a statement below providing information on how
+                frequently studies and diet tips get updated on the site. <br />
+                The next element is the featured content container, which holds
+                the top 2 tasks user seek to complete on the website, ordered by
+                their priority level (finding the latest study, then diet tips).
+                The featured container has the 2 links to the pages in
+                individual cards on a grid-template that wraps cards when the
+                viewport is small and allots them their own columns when space
+                permits. Each card has a heading, an image, a description of the
+                current feature for each link, and a link (styled like a button)
+                to the page. <br />Next is the resources container, which holds
+                external links to websites that provide information that serves
+                the websites mission. Each resource meets a key category:
+                nutrition information on food, managing personal nutrient
+                levels, and the science of the food we derive nutrition from.
+                The resources container also contains a card row with cards for
+                each element that works and is styled the same as featured
+                content. The only difference is the images used are original
+                icon illustrated SVG's created to represent each key category.
+                The purpose of using icons and SVG's is for the benefit of
+                updated external sources without locating a new image or
+                worrying about copyright. The colors can also be updated to fit
+                the theme if the theme is changed in the future.
+              </td>
+              <td>
+                The semantic structure for the home page was adapted from
+                Deliverable 5
                 (Module5-Navigation-Interaction-Test-Starter/index.html).
                 Changes were made to the color theme and content was changed to
                 fit the website purpose.
               </td>
             </tr>
             <tr>
+              <td>Studies Page Semantic Structure</td>
+              <td>Studies Page (studies.html)</td>
+              <td>
+                The purpose of the Studies page is to provide the featured
+                nutrition study for users. The organization and flow of content
+                is responsive. The order of elements on the page is as follows
+                from top to bottom: the introduction of the study topic, the
+                data story, referenced figures (images) from the study, the
+                comparison chart of data, a customized SVG summarizing the
+                conclusion of the study, and the sources used and referenced in
+                the study in APA citation format.
+              </td>
+              <td>
+                I decided to adapt the semantic structure of the studies page
+                from Deliverable 2 (Deliverable_Data-Story/index.html). Changes
+                were made to the color theme, but the rest remains the same as
+                the content fits the topic, follows a logical reading order, is
+                responsive, and intuitive for users to navigate through.
+              </td>
+            </tr>
+            <tr>
+              <td>Diet Tips Page Semantic Structure</td>
+              <td>Diet Tips Page (diet-tips.html)</td>
+              <td>
+                The purpose of the diet tips page is to provide the featured
+                diet tips article for users. The diets tips article focuses on
+                one key topic (similar to studies) and researches one nutrient
+                can improve your diet and where to find it. <br />
+                The organization and flow of content is responsive. The order of
+                elements on the page is as follows from top to bottom: the
+                introduction of the nutrient topic, the aside element that jumps
+                to different sections of the article and is a sticky element
+                that scrolls with the user till the bottom of the article (on
+                narrow screens the aside is above the article), a figure
+                (image/caption) that provides context and sets the stage for the
+                article, the article itself (with a blockquote that breaks up
+                the page), the next article section has an image clipped by a
+                shape with a shaped margin, the remainder of the article, and
+                the sources used and referenced in the article in APA citation
+                format.
+              </td>
+              <td>
+                I decided to adapt the semantic structure of the diet tips page
+                from Deliverable 4
+                (Deliverable_Layerable-Feature-Story_Nappen/index.html). Changes
+                were made to the color theme, but the rest remains the same as
+                the content fits the topic, follows a logical reading order, is
+                responsive, and intuitive for users to navigate through.
+              </td>
+            </tr>
+            <tr>
+              <td>Join Page Semantic Structure</td>
+              <td>Join Page (join.html)</td>
+              <td>
+                The purpose of the Join page is to provide a place for users to
+                apply to join the organization as a writer, research, or both.
+                The form does not ask for personal information and as this is a
+                fictional site, no real data is collected, so the action
+                attribute for the form is empty. There is also a disclosure at
+                the top of the form instructing not to provide confidential
+                information.
+                <br />
+                The organization and flow of content is responsive. The order of
+                elements on the page is as follows from top to bottom: the
+                introduction of the explaining what the form is for and what to
+                expect after submitting the form, the privacy disclosure, and
+                the form itself.
+              </td>
+              <td>
+                I decided to refactor the semantic structure of the diet tips
+                page from Deliverable 3
+                (Deliverable_Inclusive-Form-Flow_Nappen/index.html). Changes
+                were made to the color theme, the phone number input and contact
+                preference was removed (only one form of contact is necessary),
+                and additional states were added to the form.
+              </td>
+            </tr>
+            <tr>
               <td>Design System</td>
               <td>
                 The design system is applied to every html document via the
-                stylesheet titled styles.css
+                stylesheet (styles.css).
               </td>
               <td>
-                The design system is meant to provide organized spacing and
+                The design system is meant to provide organized variables that
+                help maintain consistent values and avoid error through typos or
+                inconsistent values. Design tokens cover font, color theme,
+                spacing, font sizes, weights, radius (for borders) and padding.
                 reflect an approachable but scientific aesthetic. Final colors
                 were simplified and renamed for easier understanding and a
                 cleaner design. Fonts were adapted from Module 2
@@ -123,14 +241,36 @@
               <td>
                 The design system was refactored through consolidation of
                 tokens, renaming, and final colors were replaced but inspired by
-                the Module 1 Deliverable assignment.
+                the Module 1 Deliverable assignment. Spacing, padding, radius,
+                fonts, sizes were consistently used in each deliverable project.
+                (Imported font families was introduced with Deliverable 2). The
+                primary changes included the names of the design tokens, and the
+                colors used.
               </td>
             </tr>
             <tr>
               <td>Figure</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>
+                Three figures are used--two on the studies page (studies.html),
+                and one is on the diet tips page (diet-tips.html).
+              </td>
+              <td>
+                The 2 figures on the studies page represent data referenced to
+                in the data story. The figures create a visualization through a
+                bar chart and a line graph. The figcaption for both images
+                provide the big takeaway from the figures along with their
+                source information. The third figure on the diet tips page
+                provides additional context to what the article is about and
+                identifies a key source mentioned in the article of fiber.
+              </td>
+              <td>
+                These figures were fully adapted from past projects. The two
+                figures on the studies page are from Deliverable 2
+                (Deliverable_Data-Story/index.html). The figures on the diet
+                tips page are from Deliverable 4
+                (Deliverable_Layerable-Feature-Story_Nappen/index.html). No
+                changes were made.
+              </td>
             </tr>
             <tr>
               <td>Table</td>
@@ -153,51 +293,201 @@
             </tr>
             <tr>
               <td>Form</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>The form is located on the join page (join.html).</td>
+              <td>
+                The form is a place where users can apply to join the
+                organization as a writer, researcher, or both. As this is a
+                fictional website, the action attribute is empty, so the data
+                gets sent to the URL upon submission. The form asks for contact
+                information (the name identifies the candidate, the email is a
+                way to get ahold of the applicant after submitting, and
+                preferred contact time allows the organization to be respectful
+                of the applicants time by contacting them when they will be
+                available), preferred position (writing (for diet tips),
+                researching (for studies), or both), and an optional section
+                (where the applicant can leave a note on why they want to join
+                and where they heard about the website for marketing data).
+                Required sections are all marked with a asterisk; validity
+                states create a visual representation of default, valid, and
+                invalid states that do not just rely on color; and there are
+                error/requirement messages to help the user correct their
+                mistakes.
+              </td>
+              <td>
+                The form was refactored from Deliverable 3
+                (Deliverable_Inclusive-Form-Flow/index.html). The phone number
+                and preferred contact method were removed as email was a
+                sufficient contact method and simplifies data being required
+                from the user, thus improving their privacy. Colors were also
+                updated with the websites theme and states were updated to be
+                more forward. The states were newly created to be more reliant
+                on methods other than color (border width, scale, and
+                box-shadow). Color is used more as a secondary accent to be more
+                indicative to users. The rest remains the same as the original.
+              </td>
             </tr>
             <tr>
               <td>SVG</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>The SVG is on the studies page (studies.html).</td>
+              <td>
+                The SVG was an original creation used to summarize the
+                conclusion of the research study. The studies purpose was to
+                determine which wheat class is the most nutrient dense. Results
+                show that soft white had the most micro-nutrients and durum had
+                the most macro-nutrients. The SVG has an illustration of the
+                wheat classes on both ends with their top values being displayed
+                in the middle side-by-side.
+              </td>
+              <td>
+                This SVG was refactored from the Module 2 deliverable
+                (Deliverable_Data-Story/index.html). Colors in the SVG were
+                changed to match the websites theme with modified colors, font
+                family, and sizes.
+              </td>
             </tr>
             <tr>
               <td>Navigation</td>
-              <td>The navigation is located in the header of each page.</td>
-              <td>The navigation allows users to </td>
-              <td>Refactor</td>
+              <td>
+                The navigation is located in the header of each page
+                (index.html, studies.html, diet-tips.html, and join.html).
+              </td>
+              <td>
+                The navigation allows users to navigate to other pages of the
+                website. The navigation list items are ordered by priority.
+                Current page is notated by being overlined. The menu button
+                opens and closes the list on click when viewports are small. The
+                button is also keyboard accessible. The menu button disappears
+                on wider viewports and has all list items appear in a row.
+              </td>
+              <td>
+                The navigation was adapted from Deliverable 5
+                (Module5-Navigation-Interaction-Test-Starter/index.html). The
+                only updates made were the color scheme from the theme.
+              </td>
             </tr>
             <tr>
               <td>Positioning</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>
+                Positioning is used on the home page (index.html) for the
+                website introduction on the tagline class paragraph. It is also
+                used on the aside sticky element and the figcapture on the diet
+                tips (diet-tips.html)
+              </td>
+              <td>
+                The tagline uses a relative position so it can be moved closer
+                to the heading and stay in the normal document flow while
+                anchored to its container. The close approximation accompanied
+                by small italic text creates a subtext association between the
+                paragraph element and the heading. This helps make it more
+                readable by the user.<br />
+                The aside sticky element allows the user to jump to the
+                different sections of the article. If they only want to read
+                specific parts and skip the rest the aside allows them to do so.
+                The sticky positioning allows the aside to travel with users
+                while they read through the article. This is also helpful to the
+                user if they need to jump back to a different section, speeding
+                up article navigation. The figcaption uses the relative position
+                to create a visual effect on the image in the figure. It
+                primarily serves as a decorative component.
+              </td>
+              <td>
+                The home page relative positioned tagline was refactored from
+                Deliverable 5
+                (Module5-Navigation-Interaction-Test-Starter/index.html). The
+                home page has a little site introduction with a tagline that I
+                used the general structure for. I added the border-bottom and
+                paragraph below with information on how often content updated on
+                the site. The sticky aside element was adapted from Deliverable
+                2 (Deliverable_Data-Story/index.html). The only changes that
+                were made where the colors used. The relative positioned
+                figcaption element is also adapted from Deliverable 2 with no
+                changes made.
+              </td>
             </tr>
             <tr>
               <td>Shape</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>Shape is used on the diet tips page (diet-tips.html).</td>
+              <td>
+                The shape creates a dynamic focal point in the article and
+                creates more space for the text to wrap around. The clipped
+                circle on the image display fiber is fully responsive. It moves
+                above text on smaller viewports and is on the left side on wider
+                viewports. When wide, the text falls around the circle margin of
+                the image. The circle margin used symbolizes the plate you find
+                these foods on.
+              </td>
+              <td>
+                This shape is fully adapted from the Module 2 deliverable
+                (Deliverable_Data-Story/index.html). No changes were made.
+              </td>
+            </tr>
+            <tr>
+              <td>States</td>
+              <td>
+                States are applied to all pages from the stylesheet
+                (styles.css). You can locate them in the comment sections "||
+                States".
+              </td>
+              <td>
+                States are used to create a visual cue to the user based on the
+                state of the interactive element they are interacting with.
+                There is a state style applied for disabled elements (lower
+                opacity and no cursor), inputs that are disabled have a gray
+                background, default elements in a form (input, preferred time
+                dropdown, text area, and required elements) have their
+                background color set to inherit to set a baseline for different
+                validity states, user valid inputs have a solid inset box shadow
+                with sharp lines that uses a green color already in the theme,
+                user invalid inputs get a dark coral inset box shadow with sharp
+                lines, and checked radio buttons get larger top and bottom
+                borders with a green color.
+              </td>
+              <td>
+                These states were refactored from both Deliverable 3
+                (Deliverable_Inclusive-Form-Flow/styles.css) and Deliverable 6
+                (Module6-Microinteraction-Study/styles.css). The general idea of
+                using red and green colors to indicate valid and invalid states
+                is from deliverable 3. The thicker top and bottom border was
+                pulled from specimen 02 on Deliverable 6 but with different
+                colors. I newly added the sharp edged inset box shadow to act
+                like an inset border that provided shape and color as a visual
+                que.
+              </td>
             </tr>
             <tr>
               <td>Effect/Motion</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
-            </tr>
-            <tr>
-              <td>Testing</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
-            </tr>
-            <tr>
-              <td>Documentation</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
+              <td>
+                Effects are applied to all pages from the stylesheet
+                (styles.css). You can locate them in the comment sections "||
+                Hover, focus-visible, active, and aria-current styles.".
+              </td>
+              <td>
+                Hovering over a button or link (which are styled similarly to
+                buttons) have a hover effect by scaling up the element,
+                lightening the background, changing the text color, and adding a
+                thick border. This creates strong contrast between states,
+                signifying to the user that this is an interactive element.<br />
+                When the button/link is pressed a contrasting box-shadow appears
+                behind the element and the scale of the element shrinks
+                (creating a pressed effect). This helps the user know that there
+                action had an effect on the interactive element. <br />
+                When a mouse isn't used the visible focus indicator appears
+                around each focused element as the user is tabbing through. The
+                indicator has the thick border with a light high contrasting
+                color and an offset outline of 1px so it rests just at the edges
+                of the element making the placement on the page easy to follow.
+                The skip link will also appear in the top left corner when first
+                tabbing through the document and hides when not in use. This
+                helps screen readers skip straight to the content.
+              </td>
+              <td>
+                The visible focus indicator and hovering effect was refactored
+                from Deliverable 5
+                (Module5-Navigation-Interaction-Test-Starter/index.html) with
+                but using lighter based contrast instead of darker contrasts and
+                increasing the border radius of links when hovering. The scale
+                of and active state was newly introduced to add a visual cue.
+              </td>
             </tr>
           </tbody>
         </table>
