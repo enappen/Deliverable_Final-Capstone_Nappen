@@ -243,7 +243,7 @@ figcaption {
   min-width: 0;
 }
 @supports (position: relative) {
-  figcaption {
+  #fiber-cap {
     position: relative;
     z-index: var(--layer-raised);
     top: -4rem;
@@ -429,6 +429,18 @@ a:active {
 }
 
 /* || Table Styles */
+.study-fig{
+  margin:1rem;
+  padding:var(--spacing-sm);
+  border:1px solid var(--theme-accent);
+  border-radius:var(--radius);
+}
+.study-cap {
+  margin-top:.75rem;
+  background-color: #fff;
+  color: var(--theme-ink);
+  font-weight: var(--weight-body);
+}
 /* Tables */
 .table-region {
   overflow-x: auto;
