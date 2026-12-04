@@ -128,7 +128,6 @@ footer {
   color: var(--theme-ink);
   font-weight: var(--weight-heading);
   padding: var(--padding-button);
-  letter-spacing: 3%;
   font-size: 1rem;
   margin-top: var(--spacing);
   border-radius: var(--radius);
@@ -260,12 +259,24 @@ figcaption {
 input:disabled {
   background-color: #b3b3b3;
 }
-button:hover, a:hover {
-  transform: scale(1.05);
+input:default,
+#time:default,
+select:default textarea:default,
+input:required {
+  background-color: inherit;
 }
-button:active, a:active {
-  box-shadow: 3px 3px 3px var(--theme-accent);
-  transform: scale(0.9);
+input:user-valid,
+select:user-valid,
+#time:user-valid,
+textarea:user-valid {
+  box-shadow: inset 0 0 0 3px var(--theme-accent);
+}
+input:user-invalid,
+select:user-invalid,
+#time:user-invalid,
+textarea:user-invalid {
+  box-shadow: inset 0 0 0 3px var(--theme-hover);
+  border: 4px solid var(--theme-dark); 
 }
 .choice input:checked + label {
   border-width: 0.5rem 0.15rem 0.5rem 0.15rem; 
@@ -273,6 +284,13 @@ button:active, a:active {
 }
 
 /* || Hover, focus-visible, active, and aria-current styles. */
+button:hover, a:hover {
+  transform: scale(1.05);
+}
+button:active, a:active {
+  box-shadow: 3px 3px 3px var(--theme-accent);
+  transform: scale(0.9);
+}
 .menu-button li:focus-visible,
 a:hover {
   border: 3px solid var(--theme-hover);
@@ -663,27 +681,7 @@ textarea {
 #discovery {
   max-width: 34ch;
 }
-/* Styling valid and invalid entries 
-after user has interacted with element*/
-input:default,
-#time:default,
-select:default textarea:default,
-input:required {
-  background-color: inherit;
-}
-input:user-valid,
-select:user-valid,
-#time:user-valid,
-textarea:user-valid {
-  box-shadow: inset 0 0 0 3px var(--theme-accent);
-}
-input:user-invalid,
-select:user-invalid,
-#time:user-invalid,
-textarea:user-invalid {
-  box-shadow: inset 0 0 0 3px var(--theme-hover);
-  border: 4px solid var(--theme-dark); 
-}
+
 
 /* Hide only the enhanced, collapsed narrow list. */
 .js .nav-list[data-open="false"] {

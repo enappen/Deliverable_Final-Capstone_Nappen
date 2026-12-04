@@ -500,7 +500,8 @@
       <section>
         <h2>3. Focused Release Check</h2>
         <ul>
-          <li>HTML and CSS validation: [result]</li>
+          <li>HTML and CSS validation: 
+            <ul><li>The testing for all pages (except for index.html) passed. There were some warnings regarding missing headings for sections. The headings are there, the heading and paragraph text are in their own containers wrapped in a parent element (for formatting) so the validator isn't catching it. The index.html got an error for line 34, because the opening h1 was closed with an h2. I fixed this by changing both to h2. Then it passed.</li></ul></li>
           <li>Published links and assets: [result]</li>
           <li>320 CSS pixels and 200% zoom: [result]</li>
           <li>Keyboard and visible focus: [result]</li>
