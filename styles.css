@@ -177,10 +177,10 @@ footer {
   justify-content: center;
 }
 .tag-head {
-  width: 100%;
+  width: 95%;
 }
 .tag-heading {
-  font-size: 3rem;
+  font-size: 2.3rem
 }
 .tagline {
   position: relative;
@@ -344,7 +344,7 @@ a:active {
   width: 100%;
   max-height: 7rem;
 }
-.card-container h2, .card-container h1 {
+.card-container h2 {
   color: var(--theme-accent-light);
   padding-left: var(--spacing);
   padding-top: var(--spacing);
@@ -359,7 +359,7 @@ a:active {
   display: grid;
   grid-template-rows: repeat(4, 1fr);
   max-width: 100%;
-  width: 18rem;
+  width: 16rem;
   background-color: var(--theme-background);
   box-shadow: 2px 2px 7px var(--theme-dark);
   padding: var(--spacing);

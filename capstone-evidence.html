@@ -528,7 +528,25 @@
               </li>
             </ul>
           </li>
-          <li>320 CSS pixels and 200% zoom: [result]</li>
+          <li>
+            320 CSS pixels and 200% zoom:
+            <ul>
+              <li>
+                To test the websites responsiveness to narrow viewports and
+                sharp text, I opened the published site to responsive mode, set
+                it to 320px wide, and zoomed in to 200%. I expected the site to
+                adapt with no overflow or overlap. I observed links in the
+                sources page were causing overflow, prompting a side scrollbar
+                to appear. (See finding and repair below).
+              </li>
+              <li>
+                I further observed on the home page that the page heading (in
+                the tag-head class container) and cards were overflowing. To fix
+                the issue I changed the font-size from 3rem to 2.3rem and
+                changed the card class width from 18rem to 16.
+              </li>
+            </ul>
+          </li>
           <li>Keyboard and visible focus: [result]</li>
           <li>Form labels, constraints, errors, and recovery: [result]</li>
           <li>Reduced motion and JavaScript unavailable: [result]</li>
@@ -540,13 +558,60 @@
         <table>
           <thead>
             <tr>
-              <th>Finding and condition</th>
+              <th>Finding and Condition</th>
               <th>Impact</th>
               <th>Repair</th>
               <th>Exact retest and result</th>
             </tr>
           </thead>
           <tbody>
+            <tr>
+              <td>
+                To test the websites responsiveness to narrow viewports and
+                sharp text, I opened the published site to responsive mode, set
+                it to 320px wide, and zoomed in to 200%. I expected the site to
+                adapt with no overflow or overlap. I observed links in the
+                sources page were causing overflow.
+              </td>
+              <td>
+                This caused a side scrollbar to appear where it shouldn't be
+                necessary.
+              </td>
+              <td>
+                I tried fixing the issue by applying the section with
+                "overflow-wrap: break-word;" and "word-wrap: break-word;" but
+                the links still weren't wrapping. I started to test individual
+                components like the line break element and the anchor element. I
+                was able to determine that removing the anchor element around
+                the link allowed the URL to wrap.
+              </td>
+              <td>
+                I removed the anchored link since the URL was already fully
+                written out and the active link wasn't essential to APA
+                formatting. Then I reset the viewport width to 320px and zoomed
+                in 200% (creating the same conditions that caused the overflow).
+                I observed that the URL's wrapped no problem and the side
+                scrollbar disappeared on the Studies and Diet Plan pages.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                I further observed on the home page that the page heading (in
+                the tag-head class container) and cards were overflowing.
+              </td>
+              <td>
+                This obstructs the view of the text making it more difficult for
+                the user. 
+              </td>
+              <td>
+                To fix the issue I changed the font-size from 3rem to
+                2.3rem and changed the card class width from 18rem to 16rem.
+              </td>
+              <td>
+                To repeat the conditions where the error occurred, I set the viewport to 
+                320px and 200% zoom. I observed the heading was properly scaled to fit in the viewport.
+              </td>
+            </tr>
             <tr>
               <td>[What happened and under which condition]</td>
               <td>[Affected content, task, or user]</td>
@@ -555,13 +620,16 @@
             </tr>
           </tbody>
         </table>
-        <p>Add two more rows.</p>
       </section>
       <section>
         <h2>5. Screenshots</h2>
         <p>
-          [Insert two or three labeled screenshots. Connect each screenshot to a
-          requirement, test, or repair.]
+          A screenshot of before and after the URL overflow fix that occurred when the viewport was set to 320px wide and 200% zoom.<br>
+          <img style="max-width: 500px;" src="Screenshots/URL-overflow-Before-After.png" alt="Screenshot of a before and after picture where the image on the left has a URL overflowing off the page and the URL wrapping on the right image.">
+        </p>
+        <p>
+          A screenshot of before and after the heading of tag-head class element overflowed on the home page when the viewport was set to 320px wide and 200% zoom.<br>
+          <img style="max-width: 500px;" src="Screenshots/320w-200z-Overflow_Before-After.png" alt="A screenshot of a before and after picture where a heading is overflowing off a page and the right image where it is scaled down.">
         </p>
       </section>
       <section>
