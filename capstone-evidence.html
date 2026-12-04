@@ -541,15 +541,73 @@
               </li>
               <li>
                 I further observed on the home page that the page heading (in
-                the tag-head class container) and cards were overflowing. To fix
-                the issue I changed the font-size from 3rem to 2.3rem and
-                changed the card class width from 18rem to 16.
+                the tag-head class container) and cards were overflowing. (See
+                finding and repair below.)
+              </li>
+              <li>
+                After fixing the above issues, I continued observing through the
+                pages. I observed that the text remained at a high resolution,
+                crisp, and legible. Content properly wrapped and scaled to fit
+                the viewport.
               </li>
             </ul>
           </li>
-          <li>Keyboard and visible focus: [result]</li>
-          <li>Form labels, constraints, errors, and recovery: [result]</li>
-          <li>Reduced motion and JavaScript unavailable: [result]</li>
+          <li>
+            Keyboard and visible focus:
+            <ul>
+              <li>
+                To test the keyboard accessibility and visible focus, I tabbed
+                through all of the pages. I expected the tabbing order to move
+                in a normal order and the visible focus to be present on each
+                actionable item focused while navigating through the page. I
+                observed the visible focus was present throughout the site,
+                tabbing moved in a logical order, the table was accessible by
+                keyboard, and every task (and information) provided to the user
+                by cursor was available through keyboard. No changes needed.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Form labels, constraints, errors, and recovery:
+            <ul>
+              <li>
+                To test that form labels were present and touch user friendly, I
+                checked that all labels were present and clicking on the label
+                should enter the input it is attached to. I expected this to
+                function properly and all labels be present. I observed all
+                labels present and clicking on the label does access the input.
+                Then I completed the form with an error in format and full
+                omission of a required field. Each time a required field was
+                omitted--if the user clicked on the input but didn't complete
+                the section the invalid state would be visible and if they
+                submitted an error message would appear with guidance on how to
+                fix the issue. This process was repeated with each input and
+                garnered consistent passing results. If the form was filled out
+                in other locations, they would still be present until the form
+                was corrected in invalid spots. All tests passed.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Reduced motion and JavaScript unavailable: [result]
+            <ul>
+              <li>
+                To ensure that reduced motion worked property, I opened the
+                published website in chrome, enabled preference-reduce-motion:
+                reduce emulator in dev tools. Then I clicked through all
+                elements with transitions. I expected the reduced motion at-rule
+                to slow down transitions. I observed all transitions were
+                slower--test passed.
+              </li>
+              <li>
+                To ensure the site worked without JavaScript and that the
+                navigation would still be accessible, I commented out the
+                JavaScript link. I expected the list to be visible and the 
+                menu button to be hidden. I observed menu list items were 
+                visible and still functional. Test passed.
+              </li>
+            </ul>
+          </li>
           <li>Two current browsers: [result]</li>
         </ul>
       </section>
@@ -601,15 +659,16 @@
               </td>
               <td>
                 This obstructs the view of the text making it more difficult for
-                the user. 
+                the user.
               </td>
               <td>
-                To fix the issue I changed the font-size from 3rem to
-                2.3rem and changed the card class width from 18rem to 16rem.
+                To fix the issue I changed the font-size from 3rem to 2.3rem and
+                changed the card class width from 18rem to 16rem.
               </td>
               <td>
-                To repeat the conditions where the error occurred, I set the viewport to 
-                320px and 200% zoom. I observed the heading was properly scaled to fit in the viewport.
+                To repeat the conditions where the error occurred, I set the
+                viewport to 320px and 200% zoom. I observed the heading was
+                properly scaled to fit in the viewport.
               </td>
             </tr>
             <tr>
@@ -624,12 +683,23 @@
       <section>
         <h2>5. Screenshots</h2>
         <p>
-          A screenshot of before and after the URL overflow fix that occurred when the viewport was set to 320px wide and 200% zoom.<br>
-          <img style="max-width: 500px;" src="Screenshots/URL-overflow-Before-After.png" alt="Screenshot of a before and after picture where the image on the left has a URL overflowing off the page and the URL wrapping on the right image.">
+          A screenshot of before and after the URL overflow fix that occurred
+          when the viewport was set to 320px wide and 200% zoom.<br />
+          <img
+            style="max-width: 500px"
+            src="Screenshots/URL-overflow-Before-After.png"
+            alt="Screenshot of a before and after picture where the image on the left has a URL overflowing off the page and the URL wrapping on the right image."
+          />
         </p>
         <p>
-          A screenshot of before and after the heading of tag-head class element overflowed on the home page when the viewport was set to 320px wide and 200% zoom.<br>
-          <img style="max-width: 500px;" src="Screenshots/320w-200z-Overflow_Before-After.png" alt="A screenshot of a before and after picture where a heading is overflowing off a page and the right image where it is scaled down.">
+          A screenshot of before and after the heading of tag-head class element
+          overflowed on the home page when the viewport was set to 320px wide
+          and 200% zoom.<br />
+          <img
+            style="max-width: 500px"
+            src="Screenshots/320w-200z-Overflow_Before-After.png"
+            alt="A screenshot of a before and after picture where a heading is overflowing off a page and the right image where it is scaled down."
+          />
         </p>
       </section>
       <section>
