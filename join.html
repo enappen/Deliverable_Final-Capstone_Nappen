@@ -87,8 +87,8 @@
         </fieldset>
         <fieldset>
           <legend>Preferred position: *</legend>
-          <p class="help">Please select one option.</p>
-          <label class="choice">
+          <p class="help">Please select one option.</p> 
+          <div class="choice">
             <input
               type="radio"
               id="writing"
@@ -96,26 +96,26 @@
               value="writing"
               checked
             />
-            Writing</label
-          >
-          <label class="choice"
-            ><input
+            <label class="choice" for="writing">Writing</label>
+          </div>
+          <div class="choice">
+            <input
               type="radio"
               id="researching"
               name="position-preference"
               value="researching"
             />
-            Researching</label
-          >
-          <label class="choice"
-            ><input
+            <label class="choice" for="researching">Researching</label>
+          </div>
+          <div class="choice">
+            <input
               type="radio"
               id="both"
               name="position-preference"
               value="both"
             />
-            Both</label
-          >
+            <label class="choice" for="both">Both</label>
+          </div>
         </fieldset>
         <div class="field">
           <label for="about-you">Tell us about yourself (Optional)</label>
