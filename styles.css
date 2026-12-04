@@ -309,6 +309,13 @@ a:active {
   background-color: var(--theme-accent-light);
   max-width: 960px;
 }
+.card-row-intro {
+  background-color: var(--theme-accent-light);
+  max-width: 960px;
+}
+.card-row-intro p {
+  padding: var(--spacing);
+}
 .card-container {
   background-color: var(--theme-accent);
   border-radius: var(--radius);
@@ -319,7 +326,7 @@ a:active {
   width: 100%;
   max-height: 7rem;
 }
-.card-container h2 {
+.card-container h2, .card-container h1 {
   color: var(--theme-accent-light);
   padding-left: var(--spacing);
   padding-top: var(--spacing);
@@ -427,6 +434,18 @@ td {
 thead {
   background: var(--theme-accent);
   color: var(--theme-background);
+}
+#data-table {
+  border-top: 1px solid var(--theme-accent);
+  border-bottom: 1px solid var(--theme-accent);
+}
+#figures {
+  border-top: 1px solid var(--theme-accent);
+}
+#vector-story {
+  border-bottom: 1px solid var(--theme-accent);
+  margin-bottom: var(--spacing);
+  padding-bottom: 2rem;
 }
 
 /* || Custom SVG on Studies Page */
