@@ -67,12 +67,6 @@
           </thead>
           <tbody>
             <tr>
-              <td>[Course component]</td>
-              <td>[Page/component/file]</td>
-              <td>[Why it belongs]</td>
-              <td>[Adapt, refactor, replace, omit, or new]</td>
-            </tr>
-            <tr>
               <td>General Semantic Structure</td>
               <td>
                 All Pages (index.html, studies.html, diet-tips.html, and
@@ -526,6 +520,11 @@
                 inspected the html and found "images" folder source didn't have
                 a capital "I". After correcting, it should work.
               </li>
+              <li>
+                I noticed the figcaption settings that are applied to the figure
+                on Diet Tips causes overlap on the figcaptions on the Studies
+                page. This will need repair.
+              </li>
             </ul>
           </li>
           <li>
@@ -602,21 +601,22 @@
               <li>
                 To ensure the site worked without JavaScript and that the
                 navigation would still be accessible, I commented out the
-                JavaScript link. I expected the list to be visible and the 
-                menu button to be hidden. I observed menu list items were 
-                visible and still functional. Test passed.
+                JavaScript link. I expected the list to be visible and the menu
+                button to be hidden. I observed menu list items were visible and
+                still functional. Test passed.
               </li>
             </ul>
           </li>
-          <li>Two current browsers: 
+          <li>
+            Two current browsers:
             <ul>
               <li>
-                To ensure there is a consistent experience of the published 
-                site on different browsers, I compared appearance and 
-                performance of the published site on Google Chrome and 
-                Mozilla FireFox. I expected consistent result in 
-                appearance and function. I observed consistent outputs on each 
-                page on both browsers. Tests passed.
+                To ensure there is a consistent experience of the published site
+                on different browsers, I compared appearance and performance of
+                the published site on Google Chrome and Mozilla FireFox. I
+                expected consistent result in appearance and function. I
+                observed consistent outputs on each page on both browsers. Tests
+                passed.
               </li>
             </ul>
           </li>
@@ -683,10 +683,27 @@
               </td>
             </tr>
             <tr>
-              <td>[What happened and under which condition]</td>
-              <td>[Affected content, task, or user]</td>
-              <td>[What changed]</td>
-              <td>[Repeated condition and observed result]</td>
+              <td>
+                When observing assets and images, I noticed the figcaption
+                settings applied for the Diet Tips figure does not work for the
+                studies figures.
+              </td>
+              <td>
+                The style on the figcaption element was causing overlap and
+                distorting/hiding text the user needed on the figures on the
+                Studies page.
+              </td>
+              <td>
+                To fix the issue, I added classes to the figure on the diet page
+                and a separate set of classes on the figure and figcaption on
+                the studies page. Then, I assigned the styles originally assigned to the 
+                studies page figures that were in Deliverable 2.
+              </td>
+              <td>
+                To be sure the changes worked, I pushed changes to the repository and reloaded the 
+                page. I observed the figcaptions were separately styled on each page displaying their intended 
+                effects. Tests passed. 
+              </td>
             </tr>
           </tbody>
         </table>
@@ -715,15 +732,89 @@
       </section>
       <section>
         <h2>6. Sources, Assets, and AI</h2>
-        <p><strong>MDN/official sources:</strong> [Concise list with links]</p>
+        <p><strong>MDN/official sources:</strong> 
+          <ul>
+             <li>To review on ways to solve non-wrapping text for the repair with 
+              non-wrapping URLS, I reviewed MDN's 
+              <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Text/Wrapping_breaking_text">
+                Wrapping and Breaking Text</a> page, "An alternative property to try is word-break. This property will break the word at the point it overflows. It will cause a break-even if placing the word onto a new line would allow it to display without breaking."
+                However, after trying this solution, with numerous values, the URL's still did not wrap as it was 
+                stopped by the anchor element, which ultimately needed to be removed to solve the problem.
+            </li>
+            <li>
+              While setting up the states for inputs, I reviewed MDN's page on <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation#built-in_form_validation_examples">
+                Client-Side Validation
+              </a> Page an confirmed "The element matches the :valid CSS pseudo-class, which lets you apply a specific style to valid elements. The control will also match :user-valid if the user has interacted with the control." 
+              With this information, I made sure to use the user-valid pseudo-selector to have the error states only 
+              occur after the user has interacted with it. This stops the form from loading with blank error when the 
+              user hasn't even touched the form. 
+            </li>
+            <li>
+              To create a solid inset box shadow for valid and invalid states, I referenced 
+              MDN's <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow">
+                Box-Shadow
+              </a> Page, and confirmed "When the x-offset, y-offset, and blur are all zero, the box shadow will be a solid-colored outline of equal-size on all sides." 
+              Using this technique, I was able to create an inset border look using box-shadow.
+            </li>
+          </ul>
+        </p>
         <p>
           <strong>Assets and licenses:</strong> [Asset, creator, source,
           license/permission, and modification]
+          <ul>
+            <li>
+              <strong>Lato Font Family</strong> 
+              is designed by Lukasz Dziedzic and licensed under the Open Font License. 
+              Licensing Information: https://openfontlicense.org/ 
+            </li>
+            <li>
+              The SVG's titled "card-beaker", "card-can-label", "card-clipboard", and "Top-wheat-choices" 
+              are all originally created and designed SVG's by Emily Nappen (the website creator). 
+            </li>
+            <li>
+              The image named "Chia-Seeds" in the figure on the Diet Tips page is a public domain image, 
+              free to use without credit. Screenshot of the license from pexels.com:<br>
+              <img src="Images/chia-seeds_License-Info.png" style="max-width:400px" alt="Screenshot of 
+              free to use license for the chia seeds photo with the creator listed under the name Art">
+            </li>
+            <li>
+              The image named "fiber-plate" in the figure on the Diet Tips page is a public domain image, 
+              free to use without credit. The image is cropped and clipped with a circle shape on the Diet 
+              Tips page and cropped even smaller on the home page as the image for the Diet Tips card in the 
+              featured container.
+              Screenshot of the license from pexels.com:<br>
+              <img src="Images/Fiber-Plate_License-Info.png" style="max-width:400px" alt="Screenshot of 
+              free to use license for the chia seeds photo with the creator listed under the name Vanessa Loring">
+            </li>
+            <li>
+              The SVG named "USDA_Wheat_Food-Use" in the figure on the Studies page is a public domain image, 
+              free to use without credit. Screenshot of the license from usda.gov:<br>
+              <img src="Images/USDA_Wheat_Food-Use_License-Info.png" style="max-width:400px" alt="Screenshot of 
+              free to use license for the USDA_Wheat_Food-Use SVG with the copyright information stating it is 
+              public domain but you can include attribution optionally (which is present in the figcaption).">
+            </li>
+            <li>
+              The image named "wheat" in the featured container on the Home page is a public domain image, 
+              free to use without credit. Screenshot of the license from pexels.com:<br>
+              <img src="Images/wheat-license.png" style="max-width:400px" alt="Screenshot of 
+              free to use license for the wheat photo with the creator listed under the name Liudmyla Honcharova.">
+            </li>
+            <li>
+              The image "Wiley-Genetic-Diversity" is a source from the (author) Sthapit, the research study under Genetic Diversity in historical
+              and modern wheat varieties of the U.S. Pacific Northwest<br>
+              <img src="Images/Wiley_Genetic-Diversity_License-Info.jpg" style="max-width:400px" alt="Screenshot of 
+              license information to reference materials from research as long as work is properly cited. Attribution 
+              is listed in the figcaption and APA sources are used in sources section below.">
+              <br>Full cited source on Studies page:<br>
+                Sthapit SR, Marlow K, Covarrubias DC, rt al. (2025, Aug. 13). Genetic
+                diversity in historical and modern wheat varieties of the U.S. Pacific
+                Northwest. Crop Science, Volume 60, Issue 6. <br>
+                https://doi.org/10.1002/csc2.20299
+            </li>
+          </ul>
         </p>
         <p>
-          <strong>AI disclosure:</strong> [State “No generative AI was used,” or
-          document the tool, purpose, meaningful assistance, verification, and
-          final decision.]
+          <strong>AI disclosure:</strong> No generative AI was used.
         </p>
       </section>
     </main>
