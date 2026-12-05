@@ -551,6 +551,7 @@ svg .cls-7 {
   font-size: var(--padding-header);
   background-color: var(--theme-accent-light);
   box-shadow: inset 0 0 3px var(--theme-ink);
+  margin-top:3rem;
 }
 .sources-apa a {
   color: var(--theme-ink);
@@ -587,13 +588,15 @@ svg .cls-7 {
     z-index: var(--layer-raised);
     margin-inline-start: -2rem;
   }
+}
+@media (min-width: 30.75rem) {
   .shape-portrait {
     float: inline-start;
   }
   @supports (shape-outside: circle(27%)) {
     .shape-portrait {
       border-radius: 0;
-      shape-outside: circle(27%);
+      shape-outside: circle(40%);
       shape-margin: 0.5rem;
     }
   }
