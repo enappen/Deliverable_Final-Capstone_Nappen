@@ -174,7 +174,11 @@ footer {
   left: 3.5rem;
 }
 #feature-container {
-  justify-content: center;
+  grid-template-columns: repeat(auto-fill, 420px);
+  justify-items: center;
+}
+#feature-container {
+  border-top: 5px solid var(--theme-dark);
 }
 .tag-head {
   width: 95%;
@@ -236,9 +240,9 @@ figcaption {
   font-weight: var(--weight-heading);
   text-align: center;
   background-color: var(--theme-ink);
-  padding-left: var(--space-sm);
+  padding-left: var(--spacing-sm);
   padding-top: var(--space-sm);
-  padding-bottom: var(--space-sm);
+  padding-bottom: var(--spacing-sm);
   max-width: 640px;
   min-width: 0;
 }
@@ -326,6 +330,7 @@ a:active {
   gap: 10px;
   background-color: var(--theme-accent-light);
   max-width: 960px;
+  justify-content: center;
 }
 .card-row-intro {
   background-color: var(--theme-accent-light);
